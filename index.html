@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Michigan Ehliyet Rehberi (TR / EN)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-bar">
+      <button class="menu-btn" id="menuToggleBtn" aria-label="Menüyü Aç">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <div class="header-title" id="headerTitle">📋 Sınav &amp; Süreç</div>
+      <div class="header-controls">
+        <button class="speed-toggle" id="speechSpeedBtn" title="İngilizce sesli okuma hızını değiştir">🔊</button>
+        <div class="progress-pill" id="progressPill">%0</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-brand">🚗 Michigan Ehliyet</div>
+        <div class="drawer-sub">2026 Resmi Rehber (TR / EN)</div>
+      </div>
+      <button class="drawer-close" id="closeDrawerBtn" aria-label="Menüyü Kapat">✕</button>
+    </div>
+
+    <div class="drawer-progress" id="drawerProgress">İlerleme: 0/49 (%0)</div>
+
+    <nav class="drawer-nav" id="navTabs">
+      <button class="drawer-item active" data-tab="exam">📋 Sınav &amp; Süreç</button>
+      <button class="drawer-item" data-tab="modules">📚 Konular</button>
+      <button class="drawer-item" data-tab="signs">🛑 Trafik İşaretleri</button>
+      <button class="drawer-item" data-tab="glossary">📖 Sözlük &amp; Panel</button>
+      <button class="drawer-item" data-tab="cards">🃏 Kart Oyunu</button>
+      <button class="drawer-item" data-tab="quiz">📝 Deneme Sınavı</button>
+    </nav>
+
+    <div class="drawer-foot">
+      <button class="btn" id="drawerSpeedBtn" style="width:100%;justify-content:center">🔊 Ses Hızı: Normal</button>
+      <button class="btn" id="drawerFsBtn" style="width:100%;justify-content:center">⛶ Tam Ekran</button>
+    </div>
+  </aside>
+
+  <main class="container" id="appRoot"></main>
+
+  <script src="data-exam.js"></script>
+  <script src="data-rules.js"></script>
+  <script src="data-quiz.js"></script>
+  <script src="data-games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

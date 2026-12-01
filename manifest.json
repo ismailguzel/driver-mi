@@ -1,0 +1,9 @@
+{
+  "name": "Michigan Ehliyet Rehberi",
+  "short_name": "MI Ehliyet",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e3a8a",
+  "start_url": "./",
+  "scope": "./"
+}
