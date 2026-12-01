@@ -922,6 +922,764 @@ window.MI_QUIZ_DATA = {
       ],
       correct: 1,
       expTr: "Sharrow işareti (Sayfa 30) şeridin bisikletliler ve sürücüler tarafından ortak kullanıldığını gösterir; bisikletlilere yer ve mesafe bırakın."
+    },
+    {
+      id: "q61",
+      section: "rules",
+      official: false,
+      qEn: "Under Michigan's seat belt law, who must be buckled in a moving passenger vehicle?",
+      qTr: "Michigan emniyet kemeri yasasına göre hareket halindeki bir araçta kimlerin kemer takması zorunludur?",
+      options: [
+        { en: "Only the driver", tr: "Yalnızca sürücü" },
+        { en: "Only front-seat occupants", tr: "Yalnızca ön koltukta oturanlar" },
+        { en: "Only children under age 8", tr: "Yalnızca 8 yaş altı çocuklar" },
+        { en: "The driver, front-seat passengers, and all passengers under 16 in all seating positions", tr: "Sürücü, ön koltuk yolcuları ve tüm koltuklardaki 16 yaş altı bütün yolcular" }
+      ],
+      correct: 3,
+      expTr: "Michigan yasasına göre (Sayfa 19) sürücü, ön koltuktakiler ve arka koltuk dahil tüm koltuklardaki 16 yaşından küçük bütün yolcular kemer takmak zorundadır."
+    },
+    {
+      id: "q62",
+      section: "rules",
+      official: false,
+      qEn: "Children under what age must ride in the rear seat whenever one is available?",
+      qTr: "Mümkün olduğunda kaç yaşından küçük çocukların arka koltukta oturması zorunludur?",
+      options: [
+        { en: "Under age 13", tr: "13 yaşından küçükler" },
+        { en: "Under age 5", tr: "5 yaşından küçükler" },
+        { en: "Under age 8", tr: "8 yaşından küçükler" },
+        { en: "Under age 10", tr: "10 yaşından küçükler" }
+      ],
+      correct: 0,
+      expTr: "13 yaşından küçük tüm çocuklar araçta arka koltuk varsa mutlaka arka koltukta yolculuk etmelidir (Sayfa 19)."
+    },
+    {
+      id: "q63",
+      section: "rules",
+      official: false,
+      qEn: "Children ages 5 to 8 must use a belt-positioning booster seat until they turn 8 or reach what height?",
+      qTr: "5–8 yaş arası çocuklar 8 yaşını doldurana veya hangi boya ulaşana kadar yükseltici koltuk (booster seat) kullanmalıdır?",
+      options: [
+        { en: "4 feet", tr: "4 feet" },
+        { en: "4 feet 5 inches", tr: "4 feet 5 inç" },
+        { en: "4 feet 9 inches", tr: "4 feet 9 inç (~145 cm)" },
+        { en: "5 feet 2 inches", tr: "5 feet 2 inç" }
+      ],
+      correct: 2,
+      expTr: "Çocuklar 4 feet 9 inç boya ulaşana veya 8 yaşını doldurana kadar kemerli yükseltici koltuk (booster seat) kullanmalıdır (Sayfa 19)."
+    },
+    {
+      id: "q64",
+      section: "rules",
+      official: false,
+      qEn: "In Michigan, it is illegal to leave a child under what age unattended in a vehicle if there is any risk of harm?",
+      qTr: "Michigan'da zarar görme riski olan bir araçta kaç yaşından küçük bir çocuğu yalnız bırakmak yasaktır?",
+      options: [
+        { en: "Under age 3", tr: "3 yaşından küçükler" },
+        { en: "Under age 6", tr: "6 yaşından küçükler" },
+        { en: "Under age 10", tr: "10 yaşından küçükler" },
+        { en: "Under age 12", tr: "12 yaşından küçükler" }
+      ],
+      correct: 1,
+      expTr: "6 yaşından küçük bir çocuğu araçta yalnız bırakmak yasaktır (ancak en az 13 yaşında ve bakım sağlayabilecek biri varsa gözetimsiz sayılmaz — Sayfa 19)."
+    },
+    {
+      id: "q65",
+      section: "rules",
+      official: false,
+      qEn: "What does Michigan's Zero Tolerance Law prohibit?",
+      qTr: "Michigan'ın Sıfır Tolerans (Zero Tolerance) Yasası neyi yasaklar?",
+      options: [
+        { en: "Driving with a BAC above 0.08% for adults 21+", tr: "21 yaş üstü için %0.08 üzerinde araç kullanmayı" },
+        { en: "Honking near hospitals", tr: "Hastane yakınında korna çalmayı" },
+        { en: "Parking on bridges", tr: "Köprü üzerine park etmeyi" },
+        { en: "Anyone under age 21 from driving after consuming alcohol", tr: "21 yaşından küçüklerin alkol tükettikten sonra araç kullanmasını" }
+      ],
+      correct: 3,
+      expTr: "Sıfır Tolerans Yasası (Sayfa 20) 21 yaşından küçük sürücülerin herhangi bir miktar alkol aldıktan sonra araç kullanmasını yasaklar."
+    },
+    {
+      id: "q66",
+      section: "rules",
+      official: false,
+      qEn: "Adults 21 and older may legally transport up to 2.5 ounces of marijuana in Michigan. May they drive under the influence of a small amount?",
+      qTr: "21 yaş üstü yetişkinler 2.5 ons'a kadar esrar taşıyabilir; peki az miktarda esrar etkisi altında araç kullanmaları yasal mıdır?",
+      options: [
+        { en: "No, operating a vehicle under the influence of any amount of marijuana is illegal", tr: "Hayır, herhangi bir miktarda esrar etkisi altında araç kullanmak yasaktır" },
+        { en: "Yes, if driving under 25 mph", tr: "Evet, 25 mph altında sürülüyorsa" },
+        { en: "Yes, on local streets only", tr: "Evet, sadece yerel sokaklarda" },
+        { en: "Yes, if accompanied by another adult", tr: "Evet, yanında başka bir yetişkin varsa" }
+      ],
+      correct: 0,
+      expTr: "Esrar taşıma limiti yasal olsa da herhangi bir miktarda esrar etkisi altında araç kullanmak tamamen yasaktır (Sayfa 20)."
+    },
+    {
+      id: "q67",
+      section: "rules",
+      official: false,
+      qEn: "What does Michigan's Kelsey's Law prohibit for teen drivers holding a Level 1 or Level 2 license?",
+      qTr: "Kelsey Yasası (Kelsey's Law) Level 1 veya Level 2 ehliyetli genç sürücülere neyi yasaklar?",
+      options: [
+        { en: "Driving on freeways", tr: "Otoyollarda sürmeyi" },
+        { en: "Using a cell phone at all while driving (even hands-free), except to report an emergency", tr: "Acil durum bildirmek dışında araç kullanırken hands-free dahil her türlü telefon kullanımını" },
+        { en: "Driving in the rain", tr: "Yağmurda araç kullanmayı" },
+        { en: "Parallel parking at night", tr: "Gece paralel park yapmayı" }
+      ],
+      correct: 1,
+      expTr: "Kelsey Yasası (Sayfa 22) Level 1 ve Level 2 ehliyetli genç sürücülerin acil durumlar dışında hands-free bile olsa telefon kullanmasını tamamen yasaklar."
+    },
+    {
+      id: "q68",
+      section: "rules",
+      official: false,
+      qEn: "Distracted driving crashes—including those involving cell phones—are most likely to be what type of crash?",
+      qTr: "Cep telefonu dahil dikkat dağınıklığından kaynaklanan kazalar en sık hangi tür kaza olarak gerçekleşir?",
+      options: [
+        { en: "Head-on collisions", tr: "Kafa kafaya çarpışma" },
+        { en: "Side-swipe crashes while parking", tr: "Park ederken yandan sürtme" },
+        { en: "Rollover crashes", tr: "Takla atma kazası" },
+        { en: "Rear-end crashes", tr: "Arkadan çarpma kazaları (Rear-end crashes)" }
+      ],
+      correct: 3,
+      expTr: "Gözün yoldan ayrılması nedeniyle dikkat dağınıklığı kazaları en sık öndeki araca arkadan çarpma (rear-end) şeklinde olur (Sayfa 20)."
+    },
+    {
+      id: "q69",
+      section: "rules",
+      official: false,
+      qEn: "If you encounter an aggressive driver on the road, what should you do?",
+      qTr: "Yolda saldırgan bir sürücüyle karşılaşırsanız ne yapmalısınız?",
+      options: [
+        { en: "Don't engage, avoid eye contact, slow down and create space, or drive to a police station if threatened", tr: "Karşılık vermeyin, göz teması kurmayın, yavaşlayıp mesafe açın; tehdit edilirseniz polis karakoluna gidin" },
+        { en: "Flash your high beams and speed up beside them", tr: "Uzun far yakıp yanından hızla geçin" },
+        { en: "Stop in the middle of the lane and confront them", tr: "Şeridin ortasında durup tartışın" },
+        { en: "Follow them closely to record their license plate", tr: "Plakasını almak için yakından takip edin" }
+      ],
+      correct: 0,
+      expTr: "Saldırgan sürücülerle asla muhatap olmayın, göz teması kurmayın ve mesafe açarak geçmesine izin verin; tehdit varsa polis karakoluna/kalabalık yere sürün (Sayfa 21)."
+    },
+    {
+      id: "q70",
+      section: "rules",
+      official: false,
+      qEn: "Accumulating how many points on your Michigan driving record within a two-year period triggers a driver assessment reexamination?",
+      qTr: "Michigan sürücü sicilinizde 2 yıllık bir dönem içinde kaç ceza puanı birikirse yeniden sürücü değerlendirme sınavına (reexamination) çağrılırsınız?",
+      options: [
+        { en: "4 points", tr: "4 puan" },
+        { en: "6 points", tr: "6 puan" },
+        { en: "12 or more points", tr: "12 veya daha fazla puan" },
+        { en: "20 points", tr: "20 puan" }
+      ],
+      correct: 2,
+      expTr: "Puanlar 2 yıl sicilde kalır; 2 yılda 12 veya daha fazla puan birikirse SOS sizi değerlendirme sınavına çağırır (Sayfa 15)."
+    },
+    {
+      id: "q71",
+      section: "rules",
+      official: false,
+      qEn: "All new Michigan drivers are placed on probation for at least three years. To end probation, how long must the final violation- and crash-free period be?",
+      qTr: "Tüm yeni Michigan sürücüleri en az 3 yıl deneme süresindedir. Deneme süresinin bitmesi için son kaç ay kesintisiz cezasız/kazasız geçmelidir?",
+      options: [
+        { en: "The last 3 consecutive months", tr: "Son 3 ardışık ay" },
+        { en: "The last 6 consecutive months", tr: "Son 6 ardışık ay" },
+        { en: "The last 24 consecutive months", tr: "Son 24 ardışık ay" },
+        { en: "The last 10 consecutive months", tr: "Son 10 ardışık ay" }
+      ],
+      correct: 3,
+      expTr: "3 yıllık deneme süresinin (probation) sona ermesi için son 10 ayın kesintisiz kusurlu kaza, ceza veya askıya alma olmadan geçmesi gerekir (Sayfa 16)."
+    },
+    {
+      id: "q72",
+      section: "rules",
+      official: false,
+      qEn: "If you see a blind or visually impaired pedestrian using a white cane or guide dog in the road—even if they are NOT in a crosswalk—what does Michigan law require?",
+      qTr: "Yolda beyaz baston veya rehber köpek kullanan görme engelli bir yaya görürseniz—yaya geçidinde olmasa bile—Michigan yasası neyi zorunlu kılar?",
+      options: [
+        { en: "Stop and wait while they cross", tr: "Durun ve karşıya geçene kadar bekleyin" },
+        { en: "Honk to alert them and drive around", tr: "Uyarmak için korna çalıp yanından geçin" },
+        { en: "Only yield if they are in a marked crosswalk", tr: "Sadece işaretli yaya geçidindeyse yol verin" },
+        { en: "Slow down to 15 mph without stopping", tr: "Durmadan 15 mph hıza düşün" }
+      ],
+      correct: 0,
+      expTr: "Yasaya göre beyaz baston veya rehber köpek kullanan görme engelli yayalar için yaya geçidi dışında olsalar bile mutlaka durup beklemelisiniz (Sayfa 34 & 42)."
+    },
+    {
+      id: "q73",
+      section: "rules",
+      official: false,
+      qEn: "How do you complete a 'Michigan Left' when turning left from the main road?",
+      qTr: "Ana yoldan sola dönmek için 'Michigan Left' manevrasını nasıl yaparsınız?",
+      options: [
+        { en: "Turn left directly at the main intersection on a yellow light", tr: "Ana kavşakta sarı ışıkta doğrudan sola dönün" },
+        { en: "Drive straight through the intersection, make a U-turn at the median crossover just past it, then turn right", tr: "Kavşaktan düz geçin, hemen ilerideki orta refüj dönüş cebinden U-dönüşü yapın, sonra sağa dönün" },
+        { en: "Pull onto the right shoulder and wait for traffic to stop", tr: "Sağ bankete çekip trafiğin durmasını bekleyin" },
+        { en: "Reverse through the intersection", tr: "Kavşaktan geri geri geçin" }
+      ],
+      correct: 1,
+      expTr: "Michigan Left'te ana yoldan kavşağı düz geçip orta refüjdeki dönüş cebinden (median crossover) U-dönüşü yapar, ardından sağa dönersiniz (Sayfa 38)."
+    },
+    {
+      id: "q74",
+      section: "rules",
+      official: false,
+      qEn: "When entering a multi-lane roundabout and planning to turn left or make a U-turn, which lane should you choose before entering?",
+      qTr: "Çok şeritli bir döner kavşağa (roundabout) girerken sola dönecek veya U-dönüşü yapacaksanız girmeden önce hangi şeridi seçmelisiniz?",
+      options: [
+        { en: "The right lane", tr: "Sağ şerit" },
+        { en: "The shoulder", tr: "Emniyet şeridi" },
+        { en: "Switch lanes inside the circle whenever needed", tr: "İçeride gerektikçe şerit değiştirin" },
+        { en: "The left lane", tr: "Sol şerit" }
+      ],
+      correct: 3,
+      expTr: "Çok şeritli döner kavşağa girmeden şerit seçilir: Sağa dönüş = sağ şerit, Sola/U-dönüşü = sol şerit, Düz gidiş = her iki şerit (Sayfa 39)."
+    },
+    {
+      id: "q75",
+      section: "rules",
+      official: false,
+      qEn: "Which vehicles have the right-of-way over a funeral procession marked with orange flags?",
+      qTr: "Turuncu bayraklarla işaretlenmiş bir cenaze alayına (funeral procession) göre hangi araçların geçiş üstünlüğü vardır?",
+      options: [
+        { en: "Fire trucks, ambulances, and police vehicles", tr: "İtfaiye, ambulans ve polis araçları (acil durum araçları)" },
+        { en: "Delivery trucks and taxis", tr: "Kargo kamyonları ve taksiler" },
+        { en: "Motorcycles and bicycles", tr: "Motosikletler ve bisikletler" },
+        { en: "Vehicles turning right on green", tr: "Yeşil ışıkta sağa dönen araçlar" }
+      ],
+      correct: 0,
+      expTr: "Cenaze alayları acil durum araçları (itfaiye, ambulans, polis) dışındaki tüm araçlara göre geçiş üstünlüğüne sahiptir; alayın arasına girmek yasaktır (Sayfa 49)."
+    },
+    {
+      id: "q76",
+      section: "rules",
+      official: false,
+      qEn: "After passing a large commercial truck on a highway, when is it safe to merge back into the lane in front of the truck?",
+      qTr: "Otoyolda büyük bir kamyonu solladıktan sonra kamyonun önündeki şeride ne zaman geri dönmeniz güvenlidir?",
+      options: [
+        { en: "As soon as your rear bumper passes the truck's front bumper", tr: "Arka tamponunuz kamyonun ön tamponunu geçer geçmez" },
+        { en: "Wait until you can see the entire front of the truck (the cab) in your rearview mirror", tr: "İç dikiz aynanızda kamyonun ön kabininin tamamını görene kadar bekleyin" },
+        { en: "Wait until you are 5 feet ahead", tr: "5 feet öne geçince" },
+        { en: "Pass only on the right side", tr: "Sadece sağ taraftan geçin" }
+      ],
+      correct: 1,
+      expTr: "Büyük kamyonların önünde kör nokta vardır ve durma mesafeleri uzundur; dikiz aynanızda kamyonun önünün (kabinin) tamamını görmeden önüne geçmeyin (Sayfa 47)."
+    },
+    {
+      id: "q77",
+      section: "rules",
+      official: false,
+      qEn: "Why should you avoid squeezing between a large truck and the curb when the truck is preparing to turn right?",
+      qTr: "Büyük bir kamyon sağa dönüşe hazırlanırken kamyon ile kaldırım arasına neden girmemelisiniz?",
+      options: [
+        { en: "Trucks must always turn from the far left lane", tr: "Kamyonlar her zaman en sol şeritten döner" },
+        { en: "Trucks have faster acceleration than cars", tr: "Kamyonlar otomobilden hızlı hızlanır" },
+        { en: "Large trucks often need to swing wide to make right turns and need that space", tr: "Büyük kamyonlar sağa dönerken geniş açılmak zorundadır ve o alana ihtiyaç duyarlar" },
+        { en: "The curb belongs to emergency vehicles", tr: "Kaldırım kenarı acil araçlara aittir" }
+      ],
+      correct: 2,
+      expTr: "Büyük kamyonlar sağa dönerken geniş alır; sağ tarafından araya sıkışmak çok tehlikelidir (Sayfa 48)."
+    },
+    {
+      id: "q78",
+      section: "rules",
+      official: false,
+      qEn: "Which of the following are NOT allowed on Michigan freeways?",
+      qTr: "Aşağıdakilerden hangilerinin Michigan otoyollarına (freeways) girmesi yasaktır?",
+      options: [
+        { en: "Passenger cars towing small trailers", tr: "Küçük römork çeken otomobiller" },
+        { en: "Motorcycles over 250cc", tr: "250cc üzeri motosikletler" },
+        { en: "Commercial delivery trucks", tr: "Ticari dağıtım kamyonları" },
+        { en: "Pedestrians, bicycles, mopeds, scooters under 125cc, ATVs, and slow-moving vehicles", tr: "Yayalar, bisikletler, mopedler, 125cc altı scooterlar, ATV'ler ve yavaş araçlar" }
+      ],
+      correct: 3,
+      expTr: "Yayalar, bisikletler, mopedler, 125cc altı scooterlar, ATV'ler ve yavaş araçlar otoyollara giremez, normal sokakları kullanmalıdır (Sayfa 50)."
+    },
+    {
+      id: "q79",
+      section: "rules",
+      official: false,
+      qEn: "On a freeway with two lanes going in the same direction, which lane should you generally drive in?",
+      qTr: "Aynı yöne iki şeritli bir otoyolda normalde hangi şeritte sürmelisiniz?",
+      options: [
+        { en: "Stay in the right lane unless you are passing another vehicle or the right lane is blocked", tr: "Başka bir aracı sollamıyorsanız veya sağ şerit kapalı değilse sağ şeritte kalın" },
+        { en: "Stay in the left lane at all times", tr: "Her zaman sol şeritte kalın" },
+        { en: "Alternate lanes every mile", tr: "Her milde bir şerit değiştirin" },
+        { en: "Use the shoulder for slower speeds", tr: "Yavaş giderken banketi kullanın" }
+      ],
+      correct: 0,
+      expTr: "İki şeritli otoyolda sol şerit sollama içindir; sollamıyorsanız sağ şeritte kalın ve arkadan hızlı gelen olursa güvenli olduğunda sağa geçin (Sayfa 52)."
+    },
+    {
+      id: "q80",
+      section: "rules",
+      official: false,
+      qEn: "When passing another car on a two-lane highway, you must return to your lane before any oncoming vehicle is within how many feet?",
+      qTr: "İki şeritli bir yolda sollama yaparken karşıdan gelen araç kaç feet mesafeye girmeden kendi şeridinize dönmüş olmalısınız?",
+      options: [
+        { en: "50 feet", tr: "50 feet" },
+        { en: "100 feet", tr: "100 feet" },
+        { en: "200 feet", tr: "200 feet" },
+        { en: "1,000 feet", tr: "1,000 feet" }
+      ],
+      correct: 2,
+      expTr: "İki şeritli yolda sollarken karşıdan gelen araç 200 feet mesafeye gelmeden sağ şeridinize geri dönmüş olmalısınız (Sayfa 56)."
+    },
+    {
+      id: "q81",
+      section: "rules",
+      official: false,
+      qEn: "You must NOT pass another vehicle within how many feet of an intersection, railroad crossing, or view-blocked bridge/tunnel?",
+      qTr: "Kavşak, demiryolu geçidi veya görüşün kapalı olduğu köprü/tünele kaç feet mesafe içinde sollama YAPAMAZSINIZ?",
+      options: [
+        { en: "Within 25 feet", tr: "25 feet içinde" },
+        { en: "Within 100 feet", tr: "100 feet içinde" },
+        { en: "Within 300 feet", tr: "300 feet içinde" },
+        { en: "Within 500 feet", tr: "500 feet içinde" }
+      ],
+      correct: 1,
+      expTr: "Kavşak, demiryolu geçidi ve görüşün kapalı olduğu köprü/viyadük/tünele 100 feet mesafe içinde sollama yasaktır (Sayfa 57)."
+    },
+    {
+      id: "q82",
+      section: "rules",
+      official: false,
+      qEn: "During rain, when are road surfaces usually the most slippery?",
+      qTr: "Yağmur yağarken yol yüzeyi genellikle ne zaman en kaygan haldedir?",
+      options: [
+        { en: "During the first half hour of rain, before oil deposits are washed away", tr: "Yoldaki yağ kalıntıları henüz yıkanmadan önce yağmurun ilk yarım saatinde" },
+        { en: "Only after 4 hours of continuous rain", tr: "Yalnızca 4 saat aralıksız yağmurdan sonra" },
+        { en: "Right after the sun comes back out", tr: "Güneş açtıktan hemen sonra" },
+        { en: "Only on concrete freeways", tr: "Sadece beton otoyollarda" }
+      ],
+      correct: 0,
+      expTr: "Araçlardan sızan yağlar henüz yıkanmadığı için yağmurun ilk yarım saati en kaygan zamandır; özellikle kavşaklarda dikkatli olun (Sayfa 60)."
+    },
+    {
+      id: "q83",
+      section: "rules",
+      official: false,
+      qEn: "Which headlights should you use when driving in fog or heavy rain?",
+      qTr: "Siste veya şiddetli yağmurda hangi farları kullanmalısınız?",
+      options: [
+        { en: "High-beam headlights to see farther", tr: "Daha uzağı görmek için uzun farlar (high beams)" },
+        { en: "Parking lights only", tr: "Sadece park lambaları" },
+        { en: "No headlights during daytime", tr: "Gündüzleri hiç far yakmayın" },
+        { en: "Low-beam headlights (never high beams, which reflect back and worsen visibility)", tr: "Kısa farlar (low beams — uzun farlar sudan/sisten yansıyıp görüşü bozar)" }
+      ],
+      correct: 3,
+      expTr: "Yağmurda ve siste daima kısa farları (low beams) kullanın; uzun farlar su damlacıklarından geri yansıyarak görmeyi zorlaştırır (Sayfa 60)."
+    },
+    {
+      id: "q84",
+      section: "rules",
+      official: false,
+      qEn: "If your vehicle begins to skid on a slippery road, what should you do?",
+      qTr: "Kaygan yolda aracınız savrulmaya (skidding) başlarsa ne yapmalısınız?",
+      options: [
+        { en: "Slam hard on the brakes immediately", tr: "Hemen frene sonuna kadar basın" },
+        { en: "Take your foot off the accelerator and turn the front wheels gently in the direction you want to go", tr: "Ayağınızı gazdan çekin ve ön tekerlekleri gitmek istediğiniz yöne hafifçe çevirin" },
+        { en: "Accelerate hard to regain traction", tr: "Tutunma sağlamak için sertçe gaza basın" },
+        { en: "Pull the parking brake while turning sharply", tr: "Direksiyonu sert çevirip el frenini çekin" }
+      ],
+      correct: 1,
+      expTr: "Savrulmada frene abanmayın! Gazdan ayağınızı çekin ve gitmek istediğiniz yöne abartmadan direksiyon verin (Sayfa 62)."
+    },
+    {
+      id: "q85",
+      section: "rules",
+      official: false,
+      qEn: "When parking along a street curb, your vehicle must be within how many inches of the curb—and how far from a stop sign?",
+      qTr: "Sokak kenarında park ederken aracınız kaldırımdan en fazla kaç inç uzakta olmalı ve Stop tabelasına en az kaç feet mesafe bırakmalıdır?",
+      options: [
+        { en: "Within 24 inches of the curb; at least 15 feet from a stop sign", tr: "Kaldırımdan 24 inç; Stop tabelasından 15 feet" },
+        { en: "Within 6 inches of the curb; at least 10 feet from a stop sign", tr: "Kaldırımdan 6 inç; Stop tabelasından 10 feet" },
+        { en: "Within 12 inches of the curb; at least 30 feet from a stop sign or signal", tr: "Kaldırımdan en fazla 12 inç (~30 cm); Stop tabelası/trafik ışığından en az 30 feet" },
+        { en: "Within 18 inches of the curb; at least 50 feet from a stop sign", tr: "Kaldırımdan 18 inç; Stop tabelasından 50 feet" }
+      ],
+      correct: 2,
+      expTr: "Kaldırıma en fazla 12 inç mesafede park edilir (Sayfa 66); trafik ışığı, stop veya uyarı tabelasına 30 feet içinde park yasaktır (Sayfa 70)."
+    },
+
+    // === 25 ADDITIONAL SIGNS, SIGNALS & MARKINGS QUESTIONS (q86..q110 -> 50 total signs) ===
+    {
+      id: "q86",
+      section: "signs",
+      official: false,
+      signId: "one-way",
+      qEn: "What does this black-and-white rectangular 'ONE WAY' sign tell you?",
+      qTr: "Bu siyah-beyaz dikdörtgen 'ONE WAY' tabelası size neyi bildirir?",
+      options: [
+        { en: "Traffic flows only in the direction of the arrow", tr: "Trafik yalnızca ok yönünde akar" },
+        { en: "No turns allowed at the next intersection", tr: "Sonraki kavşakta dönüş yasaktır" },
+        { en: "Two-way traffic ahead", tr: "İleride iki yönlü trafik var" },
+        { en: "Dead-end street ahead", tr: "İleride çıkmaz sokak" }
+      ],
+      correct: 0,
+      expTr: "ONE WAY işareti trafiğin sadece ok yönünde tek yönlü aktığını gösterir."
+    },
+    {
+      id: "q87",
+      section: "signs",
+      official: false,
+      signId: "speed-limit",
+      qEn: "What category of sign is this white vertical rectangle with black lettering?",
+      qTr: "Üzerinde siyah yazı bulunan bu beyaz dikey dikdörtgen tabela hangi işaret grubundandır?",
+      options: [
+        { en: "Motorist service sign", tr: "Sürücü hizmet tabelası" },
+        { en: "Construction zone warning", tr: "Yol çalışması uyarısı" },
+        { en: "Recreational and cultural sign", tr: "Park ve kültür alanı tabelası" },
+        { en: "Regulatory sign (states a law you must obey, such as maximum speed limit)", tr: "Düzenleyici (kural/yasa) işareti — uyulması zorunlu azami hız vb. kuralları bildirir" }
+      ],
+      correct: 3,
+      expTr: "Beyaz zemin üstüne siyah yazılı dikey dikdörtgenler yasal olarak uyulması zorunlu kuralları (Regulatory signs) gösterir (Sayfa 25–27)."
+    },
+    {
+      id: "q88",
+      section: "signs",
+      official: false,
+      signId: "no-turn-red",
+      qEn: "When you see this 'NO TURN ON RED' sign at a traffic light, what must you do?",
+      qTr: "Bir trafik ışığında bu 'NO TURN ON RED' tabelasını görürseniz ne yapmalısınız?",
+      options: [
+        { en: "Stop and wait until the signal turns green before turning", tr: "Durun ve dönmeden önce ışığın yeşil yanmasını bekleyin" },
+        { en: "Come to a full stop, then turn right immediately", tr: "Tam durun ve hemen sağa dönün" },
+        { en: "Slow down and turn without stopping", tr: "Durmadan yavaşlayıp dönün" },
+        { en: "Turn only on a flashing red light", tr: "Sadece yanıp sönen kırmızı ışıkta dönün" }
+      ],
+      correct: 0,
+      expTr: "Bu tabela varsa kırmızı ışıkta sağa veya sola dönüş yasaktır; yeşil ışık (veya yeşil ok) yanana kadar beklemelisiniz."
+    },
+    {
+      id: "q89",
+      section: "signs",
+      official: false,
+      signId: "us-route",
+      qEn: "What type of road does this white badge-shaped marker with black numbers identify?",
+      qTr: "Üzerinde siyah rakamlar bulunan bu beyaz rozet (badge) şeklindeki tabela hangi yolu gösterir?",
+      options: [
+        { en: "Interstate freeway", tr: "Eyaletler arası otoyol (Interstate)" },
+        { en: "County route", tr: "İlçe yolu" },
+        { en: "U.S. highway", tr: "ABD Ulusal Karayolu (U.S. Highway)" },
+        { en: "Michigan state highway", tr: "Michigan eyalet yolu" }
+      ],
+      correct: 2,
+      expTr: "Beyaz rozet şekli U.S. Highway yollarını; kırmızı-beyaz-mavi kalkan ise Interstate otoyollarını gösterir (Sayfa 27)."
+    },
+    {
+      id: "q90",
+      section: "signs",
+      official: false,
+      signId: "state-route",
+      qEn: "What type of route marker is diamond-shaped with black text on a white background (such as M-14 or M-32)?",
+      qTr: "Beyaz zemin üstünde siyah yazılı eşkenar dörtgen (diamond) şeklindeki (ör. M-14 veya M-32) yol tabelası hangisidir?",
+      options: [
+        { en: "Interstate freeway", tr: "Interstate otoyolu" },
+        { en: "State highway marker", tr: "Eyalet yolu tabelası (State highway marker)" },
+        { en: "Private toll road", tr: "Özel paralı yol" },
+        { en: "School bus route", tr: "Okul otobüsü güzergahı" }
+      ],
+      correct: 1,
+      expTr: "Michigan eyalet yolu tabelaları (M-...) beyaz eşkenar dörtgen içinde siyah yazılıdır (Sayfa 27)."
+    },
+    {
+      id: "q91",
+      section: "signs",
+      official: false,
+      signId: "county-route",
+      qEn: "What does a blue pentagon-shaped route marker with yellow text identify?",
+      qTr: "Mavi beşgen (pentagon) zemin üstünde sarı yazılı yol tabelası neyi gösterir?",
+      options: [
+        { en: "School crossing", tr: "Okul geçidi" },
+        { en: "National park entrance", tr: "Ulusal park girişi" },
+        { en: "U.S. highway", tr: "ABD ulusal karayolu" },
+        { en: "County route marker", tr: "İlçe yolu (County route marker)" }
+      ],
+      correct: 3,
+      expTr: "Mavi zemin üstünde sarı yazılı beşgenler ilçe yollarını (County route) gösterir (Sayfa 27)."
+    },
+    {
+      id: "q92",
+      section: "signs",
+      official: false,
+      qEn: "What do BLUE traffic signs generally indicate?",
+      qTr: "MAVİ renkli trafik tabelaları genellikle neyi bildirir?",
+      options: [
+        { en: "Construction zones", tr: "Yol çalışması bölgelerini" },
+        { en: "Service and hospitality (gas, food, hospitals, rest areas)", tr: "Sürücü hizmetlerini (benzin, yemek, hastane, dinlenme alanı)" },
+        { en: "Regulatory speed limits", tr: "Zorunlu hız limitlerini" },
+        { en: "Railroad crossings", tr: "Demiryolu geçitlerini" }
+      ],
+      correct: 1,
+      expTr: "Mavi tabelalar benzin, yemek, hastane, dinlenme alanı ve engelli park gibi hizmet bilgilerini gösterir (Sayfa 26)."
+    },
+    {
+      id: "q93",
+      section: "signs",
+      official: false,
+      qEn: "What do GREEN traffic signs indicate?",
+      qTr: "YEŞİL renkli trafik tabelaları neyi gösterir?",
+      options: [
+        { en: "Directions, exits, and distance guidance", tr: "Yön, otoyol çıkışı ve mesafe bilgilerini" },
+        { en: "Stop or prohibited actions", tr: "Durma veya yasakları" },
+        { en: "Warning of road hazards", tr: "Yol tehlikesi uyarılarını" },
+        { en: "Emergency incidents", tr: "Acil yol olaylarını" }
+      ],
+      correct: 0,
+      expTr: "Yeşil tabelalar yönlendirme, çıkış ve mesafe rehberliği (Directions and guidance) içindir (Sayfa 26)."
+    },
+    {
+      id: "q94",
+      section: "signs",
+      official: false,
+      qEn: "What does a yellow diamond-shaped sign mean?",
+      qTr: "Sarı renkli eşkenar dörtgen (diamond) şeklindeki bir tabela ne anlama gelir?",
+      options: [
+        { en: "Stop required ahead", tr: "İleride durmak zorunludur" },
+        { en: "Recreational park area", tr: "Park ve piknik alanı" },
+        { en: "Caution or general warning of hazards or changing road conditions ahead", tr: "Dikkat / genel tehlike veya ileride değişen yol koşulları uyarısı" },
+        { en: "Gas station at next exit", tr: "Sonraki çıkışta benzin istasyonu" }
+      ],
+      correct: 2,
+      expTr: "Sarı eşkenar dörtgen tabelalar genel uyarı (Warning/Caution) bildirir (Sayfa 25–26)."
+    },
+    {
+      id: "q95",
+      section: "signs",
+      official: false,
+      qEn: "What does a steady green arrow traffic signal mean?",
+      qTr: "Sabit yeşil ok (green arrow) trafik ışığı ne anlama gelir?",
+      options: [
+        { en: "Turn immediately without looking for pedestrians", tr: "Yayalara bakmadan hemen dönün" },
+        { en: "Yield to oncoming traffic before turning", tr: "Dönmeden önce karşıdan gelen trafiğe yol verin" },
+        { en: "Stop before entering the turn lane", tr: "Dönüş şeridine girmeden önce durun" },
+        { en: "You have a protected turn because oncoming traffic has red, but still yield to pedestrians", tr: "Karşı trafiğe kırmızı yandığı için korumalı dönüşünüz vardır, ancak yayalara yine de yol vermelisiniz" }
+      ],
+      correct: 3,
+      expTr: "Yeşil ok korumalı dönüş sağlar, ancak geçitlerdeki yayalara mutlaka yol verilmelidir (Sayfa 24)."
+    },
+    {
+      id: "q96",
+      section: "signs",
+      official: false,
+      qEn: "What does a flashing yellow circular traffic light mean?",
+      qTr: "Yanıp sönen yuvarlak sarı trafik ışığı ne anlama gelir?",
+      options: [
+        { en: "Slow down, scan for traffic and pedestrians in both directions, and proceed carefully", tr: "Yavaşlayın, her iki yöndeki trafik ve yayaları tarayın ve dikkatle geçin" },
+        { en: "Come to a full stop as at a stop sign", tr: "Dur tabelası gibi tam durun" },
+        { en: "Stop and wait for a green light", tr: "Durup yeşil ışığı bekleyin" },
+        { en: "Speed up to clear the intersection", tr: "Kavşağı geçmek için hızlanın" }
+      ],
+      correct: 0,
+      expTr: "Yanıp sönen sarı ışıkta durmak zorunlu değildir; yavaşlayın, iki yönü kontrol edin ve dikkatle geçin (Sayfa 24)."
+    },
+    {
+      id: "q97",
+      section: "signs",
+      official: false,
+      qEn: "What does a steady (non-flashing) yellow traffic light mean?",
+      qTr: "Sabit (yanıp sönmeyen) sarı trafik ışığı ne anlama gelir?",
+      options: [
+        { en: "Speed up before the light turns red", tr: "Kırmızı yanmadan önce hızlanın" },
+        { en: "The light is about to turn red; stop safely if you can, or continue through if already in the intersection", tr: "Işık kırmızıya dönmek üzeredir; güvenle durabiliyorsanız durun, zaten kavşaktaysanız geçip çıkın" },
+        { en: "Yield only to vehicles on your left", tr: "Yalnızca solunuzdaki araçlara yol verin" },
+        { en: "The signal is broken", tr: "Trafik ışığı arızalıdır" }
+      ],
+      correct: 1,
+      expTr: "Sabit sarı ışık kırmızıya geçiş uyarısıdır; güvenle durabiliyorsanız kavşağa girmeden durun (Sayfa 23)."
+    },
+    {
+      id: "q98",
+      section: "signs",
+      official: false,
+      qEn: "According to Michigan's road test advice, what should you avoid doing at a steady green traffic light?",
+      qTr: "Michigan yol testi tavsiyesine göre sabit yeşil ışıkta ne yapmaktan kaçınmalısınız?",
+      options: [
+        { en: "Checking for crossing pedestrians", tr: "Karşıya geçen yayaları kontrol etmekten" },
+        { en: "Looking for vehicles finishing turns", tr: "Dönüşünü tamamlayan araçlara bakmaktan" },
+        { en: "Stopping unnecessarily when you do not need to yield to anyone", tr: "Kimseye yol vermeniz gerekmezken gereksiz yere durmaktan" },
+        { en: "Maintaining a steady speed", tr: "Sabit hızı korumaktan" }
+      ],
+      correct: 2,
+      expTr: "Yol vermek gerekmedikçe yeşil ışıkta durmayın; gereksiz durmak arkadan çarpma tehlikesi yaratır (Sayfa 23)."
+    },
+    {
+      id: "q99",
+      section: "signs",
+      official: false,
+      qEn: "At a crosswalk with a Pedestrian Hybrid Beacon, what is the difference between a steady RED light and a FLASHING RED light?",
+      qTr: "Yaya geçidindeki Pedestrian Hybrid Beacon ışığında sabit KIRMIZI ile yanıp sönen KIRMIZI arasındaki fark nedir?",
+      options: [
+        { en: "Steady red means stop and stay stopped; flashing red means stop, then continue once the crosswalk is clear", tr: "Sabit kırmızıda durup beklenir; yanıp sönen kırmızıda tam durulur, geçit boşaldığında devam edilir" },
+        { en: "Flashing red means slow down without stopping", tr: "Yanıp sönen kırmızıda durmadan yavaşlanır" },
+        { en: "Both mean proceed without stopping", tr: "İkisi de durmadan geç demektir" },
+        { en: "Steady red applies only to buses", tr: "Sabit kırmızı sadece otobüslere geçerlidir" }
+      ],
+      correct: 0,
+      expTr: "Pedestrian Hybrid Beacon (Sayfa 42): Sabit kırmızı = Dur; Yanıp sönen kırmızı = Dur, yaya geçidi boşalınca devam et."
+    },
+    {
+      id: "q100",
+      section: "signs",
+      official: false,
+      qEn: "What does a broken (dashed) yellow line down the center of a two-lane road mean?",
+      qTr: "İki şeritli bir yolun ortasındaki kesikli sarı çizgi ne anlama gelir?",
+      options: [
+        { en: "Traffic on both sides moves in the same direction", tr: "Her iki taraftaki trafik aynı yöne akar" },
+        { en: "No passing allowed at any time", tr: "Hiçbir zaman sollama yapılamaz" },
+        { en: "Bike lane boundary", tr: "Bisiklet şeridi sınırı" },
+        { en: "Opposite traffic directions; you may cross the broken line to pass if it is safe", tr: "Ters yönlü trafiği ayırır; güvenliyse sollamak için geçebilirsiniz" }
+      ],
+      correct: 3,
+      expTr: "Sarı çizgiler ters yönleri ayırır; kesikli sarı çizgi güvenliyse sollamaya izin verir (Sayfa 29)."
+    },
+    {
+      id: "q101",
+      section: "signs",
+      official: false,
+      qEn: "When a solid yellow line is on YOUR side of the center line next to a broken yellow line, what does it mean?",
+      qTr: "Kesikli sarı çizgi ile yan yana olan düz (kesiksiz) sarı çizgi SİZİN tarafınızda ise ne anlama gelir?",
+      options: [
+        { en: "You may pass slow cars anytime", tr: "Yavaş araçları istediğiniz zaman sollayabilirsiniz" },
+        { en: "Do not cross the solid yellow line from your side to pass", tr: "Kendi tarafınızdan sollamak için düz sarı çizgiyi geçemezsiniz" },
+        { en: "Only trucks may pass", tr: "Sadece kamyonlar sollayabilir" },
+        { en: "The lane is a left-turn-only lane", tr: "Şerit sadece sola dönüş şerididir" }
+      ],
+      correct: 1,
+      expTr: "Sizin tarafınızda düz sarı çizgi varsa sollama için karşı şeride geçmeniz yasaktır (Sayfa 29)."
+    },
+    {
+      id: "q102",
+      section: "signs",
+      official: false,
+      qEn: "What do broken (dashed) white lines on a multi-lane road indicate?",
+      qTr: "Çok şeritli bir yoldaki kesikli beyaz çizgiler neyi gösterir?",
+      options: [
+        { en: "Traffic moving in opposite directions", tr: "Ters yönlerde akan trafiği" },
+        { en: "Passing is strictly illegal", tr: "Şerit değiştirmenin yasak olduğunu" },
+        { en: "Lanes moving in the same direction; you may cross a broken white line to change lanes", tr: "Aynı yönde akan şeritleri; şerit değiştirmek için kesikli beyaz çizgiyi geçebilirsiniz" },
+        { en: "Railroad tracks ahead", tr: "İleride demiryolu olduğunu" }
+      ],
+      correct: 2,
+      expTr: "Beyaz çizgiler aynı yönde akan şeritleri ayırır ve kesikli beyaz çizgi şerit değişimine izin verir (Sayfa 30)."
+    },
+    {
+      id: "q103",
+      section: "signs",
+      official: false,
+      qEn: "When a solid white line marks the right edge of the road, is it legal to cross it to pass another car?",
+      qTr: "Yolun sağ kenarını işaretleyen düz beyaz çizgiyi başka bir aracı sollamak için geçmek yasal mıdır?",
+      options: [
+        { en: "No, it is illegal to cross a solid white line marking the edge of the road", tr: "Hayır, yolun kenarını gösteren düz beyaz çizgiyi geçmek yasaktır" },
+        { en: "Yes, during rush hour", tr: "Evet, yoğun trafikte yasaldır" },
+        { en: "Yes, if you signal 100 feet ahead", tr: "Evet, 100 feet önce sinyal verirseniz" },
+        { en: "Yes, when passing a truck", tr: "Evet, kamyon sollarken" }
+      ],
+      correct: 0,
+      expTr: "Yolun sağ kenarını çizen düz beyaz çizgiyi geçmek ve banketten sollama yapmak yasaktır (Sayfa 30 & 57)."
+    },
+    {
+      id: "q104",
+      section: "signs",
+      official: false,
+      qEn: "What is a row of white triangles (or dashed white lines) painted across your lane at a roundabout or crosswalk called?",
+      qTr: "Döner kavşaklarda veya bazı yaya geçitlerinde şeridiniz boyunca boyanmış beyaz üçgenler sırası neyi gösterir?",
+      options: [
+        { en: "Speed bump warning", tr: "Kasis uyarısı" },
+        { en: "Bike lane entrance", tr: "Bisiklet şeridi girişi" },
+        { en: "No parking line", tr: "Park yasağı çizgisi" },
+        { en: "Yield lines—stop behind them when yielding to traffic or pedestrians", tr: "Yol ver çizgisi (Yield line) — yol verirken bu çizginin gerisinde durun" }
+      ],
+      correct: 3,
+      expTr: "Beyaz üçgenler sırası 'Yield lines' olarak adlandırılır; yol verirken gerisinde durulur (Sayfa 31)."
+    },
+    {
+      id: "q105",
+      section: "signs",
+      official: false,
+      qEn: "At an active railroad crossing with flashing lights and lowered gates, when may you cross?",
+      qTr: "Işıkları yanıp sönen ve bariyerleri inmiş aktif bir demiryolu geçidinden ne zaman geçebilirsiniz?",
+      options: [
+        { en: "As soon as the train passes, even if lights are still flashing", tr: "Tren geçer geçmez, ışıklar sönmeden" },
+        { en: "By driving around the lowered gate if you see no train", tr: "Tren görmüyorsanız bariyerin etrafından dolaşarak" },
+        { en: "Only after the lights stop flashing, the gates are fully raised, and you verify no train is coming in either direction", tr: "Yalnızca ışıklar tamamen sönünce, bariyerler tam kalkınca ve iki yönden de tren gelmediğinden emin olunca" },
+        { en: "Immediately after shifting gears on the tracks", tr: "Rayların üzerinde vites değiştirdikten hemen sonra" }
+      ],
+      correct: 2,
+      expTr: "Işıklar sönmeden ve bariyerler tamamen kalkmadan geçmek yasaktır; ayrıca raylar üzerinde asla durmayın veya vites değiştirmeyin (Sayfa 32)."
+    },
+    {
+      id: "q106",
+      section: "signs",
+      official: false,
+      qEn: "What do a school bus's flashing YELLOW overhead lights mean?",
+      qTr: "Bir okul otobüsünün yanıp sönen SARI tepe lambaları ne anlama gelir?",
+      options: [
+        { en: "The bus is disabled on the shoulder", tr: "Otobüs arıza yapmıştır" },
+        { en: "Be prepared to stop—the bus is about to stop and activate its red lights", tr: "Durmaya hazırlanın — otobüs durmak ve kırmızı ışıklarını yakmak üzeredir" },
+        { en: "Speed up to pass the bus quickly", tr: "Otobüsü hızlıca geçmek için hızlanın" },
+        { en: "Only oncoming traffic must stop", tr: "Yalnızca karşı şerit durmalıdır" }
+      ],
+      correct: 1,
+      expTr: "Sarı tepe lambaları durmaya hazırlanın uyarısıdır; kırmızı tepe lambaları yanınca en az 20 feet geride durmanız gerekir (Sayfa 45)."
+    },
+    {
+      id: "q107",
+      section: "signs",
+      official: false,
+      qEn: "What does a yellow rectangular advisory speed sign on a freeway exit ramp tell you?",
+      qTr: "Otoyol çıkış rampasındaki sarı dikdörtgen tavsiye hız (advisory speed) tabelası size ne söyler?",
+      options: [
+        { en: "The safe speed for the exit ramp curve—slow down to this speed before reaching the curve", tr: "Çıkış rampası virajı için güvenli hızı — viraja ulaşmadan bu hıza düşmelisiniz" },
+        { en: "The minimum legal speed on the freeway", tr: "Otoyoldaki en düşük hız sınırını" },
+        { en: "The speed limit for trucks only", tr: "Sadece kamyonlar için hız sınırını" },
+        { en: "That no deceleration lane exists", tr: "Yavaşlama şeridi olmadığını" }
+      ],
+      correct: 0,
+      expTr: "Rampalar keskin virajlıdır; viraja girmeden önce sarı tavsiye hız tabelasına uygun şekilde yavaşlamalısınız (Sayfa 58)."
+    },
+    {
+      id: "q108",
+      section: "signs",
+      official: false,
+      qEn: "What does the warning sign 'BRIDGE ICES BEFORE ROAD' alert you to in cold weather?",
+      qTr: "Soğuk havalarda 'BRIDGE ICES BEFORE ROAD' uyarı tabelası sizi neye karşı uyarır?",
+      options: [
+        { en: "Bridges are closed in winter", tr: "Köprülerin kışın kapalı olduğuna" },
+        { en: "Always accelerate while crossing a bridge", tr: "Köprüden geçerken daima hızlanmanız gerektiğine" },
+        { en: "Bridges and overpasses freeze earlier than regular roads and may have invisible black ice", tr: "Köprü ve üst geçitlerin normal yollardan daha önce buzlanabileceğine ve görünmez siyah buz olabileceğine" },
+        { en: "Use high beams on all bridges", tr: "Tüm köprülerde uzun far yakmanız gerektiğine" }
+      ],
+      correct: 2,
+      expTr: "Köprüler, üst geçitler ve gölgeli yerler altından soğuk hava geçtiği için normal yoldan önce donar (Sayfa 61 & 73)."
+    },
+    {
+      id: "q109",
+      section: "signs",
+      official: false,
+      qEn: "Which dashboard warning symbols indicate low engine oil pressure and low tire pressure?",
+      qTr: "Gösterge panelindeki hangi uyarı sembolleri düşük motor yağı basıncını ve düşük lastik basıncını gösterir?",
+      options: [
+        { en: "Battery icon and Cruise Control icon", tr: "Akü simgesi ve Hız Sabitleyici simgesi" },
+        { en: "ABS icon and High-Beam icon", tr: "ABS simgesi ve Uzun Far simgesi" },
+        { en: "Air bag icon and Turn signal arrows", tr: "Hava yastığı simgesi ve Sinyal okları" },
+        { en: "Check oil (oil can icon) and Low tire pressure (exclamation mark inside tire cross-section)", tr: "Check oil (yağdanlık simgesi) ve Low tire pressure (lastik kesiti içinde ünlem)" }
+      ],
+      correct: 3,
+      expTr: "Sayfa 18'deki 10 gösterge ışığı arasında Check oil (yağdanlık) düşük yağ basıncını, ünlemli lastik simgesi ise düşük lastik basıncını bildirir."
+    },
+    {
+      id: "q110",
+      section: "signs",
+      official: false,
+      qEn: "What do GREEN pavement markings inside a bike lane—typically at intersections and driveways—indicate?",
+      qTr: "Genellikle kavşak ve garaj girişlerinde bisiklet şeridi içindeki YEŞİL yer işaretlemeleri neyi gösterir?",
+      options: [
+        { en: "Free parking spaces for bicycles and cars", tr: "Bisiklet ve araçlar için ücretsiz park yerlerini" },
+        { en: "Points of potential conflict between cars and bicycles—check and yield before crossing", tr: "Araçlar ile bisikletler arasındaki olası kesişme/çatışma noktalarını — geçmeden önce kontrol edip yol verin" },
+        { en: "High-speed passing zones", tr: "Yüksek hızlı sollama bölgelerini" },
+        { en: "School bus drop-off only", tr: "Sadece okul otobüsü indirme yerini" }
+      ],
+      correct: 1,
+      expTr: "Bisiklet şeridindeki yeşil işaretlemeler araç ve bisiklet yollarının kesiştiği dikkat gerektiren noktaları belirtir; sağa dönmeden mutlaka kontrol edip yol verin (Sayfa 44)."
     }
   ]
 };

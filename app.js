@@ -780,10 +780,13 @@
 
   function renderQuizLauncher() {
     const wrongCount = state.wrongIds.size;
+    const totalPool = QUIZ.questions.length;
+    const rulesAll = QUIZ.questions.filter(q => q.section === "rules").length;
+    const signsAll = QUIZ.questions.filter(q => q.section === "signs").length;
     return `
       <div class="card">
         <h2>📝 Deneme Sınavı ve Pratik Modları</h2>
-        <p class="muted">Michigan SOS yazılı sınavı <strong>50 sorudan</strong> oluşur ve geçmek için en az <strong>40 doğru (%80)</strong> gerekir. Aşağıdan çalışma modunuzu seçin:</p>
+        <p class="muted">Michigan SOS yazılı sınavı <strong>50 sorudan</strong> oluşur ve geçmek için her bölümden en az <strong>20/25 (%80)</strong> gerekir. <strong>Toplam Havuz: ${totalPool} Soru — ${rulesAll} Kural + ${signsAll} İşaret.</strong> Aşağıdan çalışma modunuzu seçin:</p>
         <div class="mode-grid">
           <div class="mode-card featured">
             <div>
@@ -810,7 +813,7 @@
             <div>
               <div style="font-size:1.4rem">⚡</div>
               <h3 style="margin:6px 0">Hızlı Karışık Test (15 Soru)</h3>
-              <p class="muted">60 soruluk havuzdan rastgele seçilen 15 soru ile kısa günlük tekrar.</p>
+              <p class="muted">${totalPool} soruluk havuzdan rastgele seçilen 15 soru ile kısa günlük tekrar.</p>
             </div>
             <button class="btn btn-primary" data-start-quiz="quick15" data-deferred="0">15 Soruluk Teste Başla</button>
           </div>
